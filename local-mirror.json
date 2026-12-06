@@ -1,19 +1,19 @@
 {
-    "version": "2.12.1",
+    "version": "2.12.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xwvike/local-mirror/releases/download/v2.12.1/local-mirror_2.12.1_windows_amd64.zip",
+            "url": "https://github.com/xwvike/local-mirror/releases/download/v2.12.2/local-mirror_2.12.2_windows_amd64.zip",
             "bin": [
                 "local-mirror.exe"
             ],
-            "hash": "af35dc5ec02f20d6b5ba63265a2e2c93da50a4856622d22cee12c03b80562cb0"
+            "hash": "5d890b35845240686dcdc0702ea0988a254b6ee10ba50705c83dd4e53ffb3d8d"
         },
         "arm64": {
-            "url": "https://github.com/xwvike/local-mirror/releases/download/v2.12.1/local-mirror_2.12.1_windows_arm64.zip",
+            "url": "https://github.com/xwvike/local-mirror/releases/download/v2.12.2/local-mirror_2.12.2_windows_arm64.zip",
             "bin": [
                 "local-mirror.exe"
             ],
-            "hash": "187e39295af5bdf172ee6b03fabb90f20e6e0d9bc4970f8aeff4de2d908a0f2c"
+            "hash": "798d42f4271df9630431ff3037d1f20badc9b381640fd0d85e8a1bc4a29f7f59"
         }
     },
     "homepage": "https://github.com/xwvike/local-mirror",
